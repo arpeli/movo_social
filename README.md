@@ -1,3 +1,17 @@
+# Project 2 for GROUP 33 FOR BIT2203: DATA STRUCTURES AND ALGORITHMS
+
+## Group Members
+- Ariel Boutcher -BSCCS/2025/40350
+- Loise Wambui - BSCCS/2025/40219
+- Grace Wanjiru -BSCCS/2025/39629
+- Fridah Harawo -BSCCS/2025/35619
+- Derrick Mburu - BSCCS/2025/40404
+- Rose Mateta - BSCCS/2025/39761
+- Tinaelis Mumbi - BSCCS/2025/40091
+- Ericson Karanja -BSCCS/2025/39563
+- Benie Macharia - BSCCS/2025/39532
+- Brillian Andalo - BSCCS/2025/41447
+
 # Movo — Social Media Platform
 
 Movo is a full-stack social media web application built with Django. It allows users to create accounts, publish posts, follow other users, like and comment on content, and discover trending posts. The project also serves as a practical demonstration of how core Data Structures and Algorithms (DSA) concepts can be applied in a real-world application.
